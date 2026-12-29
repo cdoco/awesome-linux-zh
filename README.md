@@ -212,6 +212,7 @@
 - [LibreOffice](https://www.libreoffice.org/) - Linux下最好的办公套件.![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://www.libreoffice.org/about-us/source-code/)
 - [LyX](http://www.lyx.org/) - 使LaTeX文档编辑器功能更加丰富..![Freeware][Freeware Icon] [![Open-Source Software][OSS Icon]](https://github.com/yihui/lyx)
 - [WPS office](http://wps-community.org/) - 最好的Linux办公套件之一.![Freeware][Freeware Icon]
+- [Toolardo PDF to Excel](https://toolardo.com/excel/pdf-to-excel) - 免费的浏览器端 PDF 转 Excel 工具，支持本地 OCR，无需安装 Office 或注册，所选文件在设备上处理。![Freeware][Freeware Icon]
 
 ### 生产力
 - [Ambient Noise](https://itsfoss.com/ambient-noise-music-player-ubuntu/) - 安装ambient noise 使你更加专注的使用Linux(其实是一款白噪音软件)![Freeware][Freeware Icon]
